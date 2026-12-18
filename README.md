@@ -19,8 +19,10 @@ One of the more challenging parts of the vulnerability assessment was reviewing 
 # How did you increase layers of security? In the future, what would you use to assess vulnerabilities and decide which mitigation techniques to use?
 
 
+
 # How did you make certain the code and software application were functional and secure? After refactoring the code, how did you check to see whether you introduced new vulnerabilities?
 
+After refactoring the application, I manually reviewed the code for syntactical, logical, and security vulnerabilities. I verified that the application executed without error, generated the corrected SHA-256 checksum, and communicated using HTTPS. I independently generated a checksum using the terminal and compared it with the checksum returned by the application. I also reran OWASP Dependency-Check to look for additional known dependency vulnerabilities introduced during refactoring. These tests helped me verify that the security improvements did not negatively impact the applications existing functionality. 
 
 # What resources, tools, or coding practices did you use that might be helpful in future assignments or tasks?
 
