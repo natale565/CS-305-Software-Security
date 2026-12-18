@@ -8,8 +8,7 @@ Artemis Financial is a financial consulting company that wanted to modernize its
 
 # What did you do well when you found your client’s software security vulnerabilities? Why is it important to code securely? What value does software security add to a company’s overall well-being?
 
-
-
+I believe I did a good job identifying vulnerabilities through a combination of manual code reviews and static testing. During my manual review, I identified hardcoded credentials and replaced them with environment variables. I also used OWASP Dependency-Check to identify known vulnerabilities in third party dependencies. Secure coding is important because a security breach could result in financial losses, legal consequences, damage to a company's reputation, and a loss of customer trust. Identifying and addressing vulnerabilities early in the software development lifecycle can help reduce the time and costs associated with fixing them later.
 
 
 # Which part of the vulnerability assessment was challenging or helpful to you?
