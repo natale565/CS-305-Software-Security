@@ -3,8 +3,12 @@
 
 # Briefly summarize your client, Artemis Financial, and its software requirements. Who was the client? What issue did the company want you to address?
 
+Artemis Financial is a financial consulting company that wanted to modernize its operations and improve the security of its public-facing web application. Because Artemis Financial handles sensitive customer and financial information, they needed a secure method for transmitting data between the client and server. Artemis Financial also wanted to implement checksum verification to ensure that data could be checked for unauthorized modifications.
+
 
 # What did you do well when you found your client’s software security vulnerabilities? Why is it important to code securely? What value does software security add to a company’s overall well-being?
+
+
 
 
 
